@@ -1,0 +1,32 @@
+2026-10-25 — full FTC Robot Controller project
+
+Base: official FIRST-Tech-Challenge/FtcRobotController v12.0
+Upstream commit: e14c2aeb33e84d4ea21697beeea9ac49557be870
+FTC Maven dependencies: 12.0.0
+Android Gradle Plugin: 8.13.2; Gradle Wrapper: 9.1.0; JDK: 17.0.11
+Android compile SDK: 30; build tools: 35.0.0; min SDK: 24; target SDK: 28
+
+Command: gradlew.bat --no-daemon --console=plain :TeamCode:assembleDebug :TeamCode:testDebugUnitTest
+Result: BUILD SUCCESSFUL; 58 tasks executed.
+Built in an ASCII-only Windows path; all 12 robot sources match the repository.
+Dependencies were resolved automatically with Gradle. No validation_sdk JARs were used.
+
+JUnit: RobotRegressionTest — 9 tests, 0 failures, 0 errors, 0 skipped.
+Coverage: mecanum, BIOBUZZ cluster adapter, 3D distance, 78-degree ballistics,
+servo aim, trigger cycle, shot gate, shot planner, target stability.
+
+APK: TeamCode/build/outputs/apk/debug/TeamCode-debug.apk
+Package: com.qualcomm.ftcrobotcontroller; version: 12.0 (63)
+Size: 51340125 bytes
+Local build SHA256: FD7D879FC08226A70E5A647DF9AD835D09E299235F506A576C30E31040AD6919
+Signature verification: PASS (APK v2, standard public FTC debug key).
+RobotMecanumTeleOp is present in DEX.
+Native RobotCore, AprilTag, OpenCV, EasyOpenCV libraries are present for
+armeabi-v7a and arm64-v8a.
+The APK hash may change on rebuild because the upstream app records build time.
+
+Upstream non-fatal warnings: deprecated Gradle/Android APIs; native libraries
+packaged without stripping debug symbols. Build and tests still succeeded.
+
+Not performed: installation on REV, live camera/motor/servo tests, calibration,
+physical launch-angle and ball/rim clearance validation. CALIBRATED remains false.
